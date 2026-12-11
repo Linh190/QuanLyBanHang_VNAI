@@ -25,7 +25,5 @@ Lead → Khách hàng → Cơ hội → Báo giá → Đơn hàng → Hợp đ�
 
 Tài khoản demo: `anh.ttm`, `ngoc.tb`, `ngan.ptk` / mật khẩu `Demo@123`.
 
-Dữ liệu là dữ liệu mô phỏng do AI tạo.
-
 ## Tác giả
 Vũ Ngọc Linh - Đại học Tài chính - Marketing
