@@ -1,0 +1,573 @@
+namespace _02_VuNgocLinh.GUI.Popups
+{
+    partial class FrmThaydoithongtinKH
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.pnlTieuDe = new System.Windows.Forms.Panel();
+            this.lblMaDau = new System.Windows.Forms.Label();
+            this.lblTenDonViDau = new System.Windows.Forms.Label();
+            this.badgeAvatar = new _02_VuNgocLinh.VnaiBadge();
+            this.pnlThan = new System.Windows.Forms.Panel();
+            this.cardSua = new _02_VuNgocLinh.VnaiPanel();
+            this.lblGhiChuSua = new System.Windows.Forms.Label();
+            this.txtDiaChi = new System.Windows.Forms.TextBox();
+            this.lblNhanDiaChi = new System.Windows.Forms.Label();
+            this.txtTinhThanh = new System.Windows.Forms.TextBox();
+            this.lblNhanTinhThanh = new System.Windows.Forms.Label();
+            this.txtEmail = new System.Windows.Forms.TextBox();
+            this.lblNhanEmail = new System.Windows.Forms.Label();
+            this.txtSdt = new System.Windows.Forms.TextBox();
+            this.lblNhanSdt = new System.Windows.Forms.Label();
+            this.lblTieuDeSua = new System.Windows.Forms.Label();
+            this.cardXem = new _02_VuNgocLinh.VnaiPanel();
+            this.lblGhiChuXem = new System.Windows.Forms.Label();
+            this.lblTenDangNhap = new System.Windows.Forms.Label();
+            this.lblNhanTenDangNhap = new System.Windows.Forms.Label();
+            this.lblNhanVienPhuTrach = new System.Windows.Forms.Label();
+            this.lblNhanNhanVienPhuTrach = new System.Windows.Forms.Label();
+            this.lblTrangThai = new System.Windows.Forms.Label();
+            this.lblNhanTrangThai = new System.Windows.Forms.Label();
+            this.lblLoaiDonVi = new System.Windows.Forms.Label();
+            this.lblNhanLoaiDonVi = new System.Windows.Forms.Label();
+            this.lblTenDonVi = new System.Windows.Forms.Label();
+            this.lblNhanTenDonVi = new System.Windows.Forms.Label();
+            this.lblMaKh = new System.Windows.Forms.Label();
+            this.lblNhanMaKh = new System.Windows.Forms.Label();
+            this.lblTieuDeXem = new System.Windows.Forms.Label();
+            this.pnlChan = new System.Windows.Forms.Panel();
+            this.btnHuy = new System.Windows.Forms.Button();
+            this.btnLuu = new System.Windows.Forms.Button();
+            this.lblLoi = new System.Windows.Forms.Label();
+            this.pnlTieuDe.SuspendLayout();
+            this.pnlThan.SuspendLayout();
+            this.cardSua.SuspendLayout();
+            this.cardXem.SuspendLayout();
+            this.pnlChan.SuspendLayout();
+            this.SuspendLayout();
+            // 
+            // pnlTieuDe
+            // 
+            this.pnlTieuDe.BackColor = System.Drawing.Color.White;
+            this.pnlTieuDe.Controls.Add(this.lblMaDau);
+            this.pnlTieuDe.Controls.Add(this.lblTenDonViDau);
+            this.pnlTieuDe.Controls.Add(this.badgeAvatar);
+            this.pnlTieuDe.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlTieuDe.Location = new System.Drawing.Point(0, 0);
+            this.pnlTieuDe.Name = "pnlTieuDe";
+            this.pnlTieuDe.Size = new System.Drawing.Size(760, 72);
+            this.pnlTieuDe.TabIndex = 2;
+            // 
+            // lblMaDau
+            // 
+            this.lblMaDau.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+            this.lblMaDau.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this.lblMaDau.Location = new System.Drawing.Point(84, 41);
+            this.lblMaDau.Name = "lblMaDau";
+            this.lblMaDau.Size = new System.Drawing.Size(640, 20);
+            this.lblMaDau.TabIndex = 2;
+            this.lblMaDau.Text = "Mã khách hàng · Loại đơn vị";
+            // 
+            // lblTenDonViDau
+            // 
+            this.lblTenDonViDau.AutoEllipsis = true;
+            this.lblTenDonViDau.Font = new System.Drawing.Font("Segoe UI Semibold", 13F);
+            this.lblTenDonViDau.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
+            this.lblTenDonViDau.Location = new System.Drawing.Point(84, 12);
+            this.lblTenDonViDau.Name = "lblTenDonViDau";
+            this.lblTenDonViDau.Size = new System.Drawing.Size(640, 28);
+            this.lblTenDonViDau.TabIndex = 1;
+            this.lblTenDonViDau.Text = "Thay đổi thông tin khách hàng";
+            // 
+            // badgeAvatar
+            // 
+            this.badgeAvatar.BackColor = System.Drawing.Color.Transparent;
+            this.badgeAvatar.Circle = true;
+            this.badgeAvatar.Fill = System.Drawing.Color.FromArgb(14, 165, 233);
+            this.badgeAvatar.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
+            this.badgeAvatar.ForeColor = System.Drawing.Color.White;
+            this.badgeAvatar.Location = new System.Drawing.Point(24, 13);
+            this.badgeAvatar.Name = "badgeAvatar";
+            this.badgeAvatar.Size = new System.Drawing.Size(46, 46);
+            this.badgeAvatar.TabIndex = 0;
+            this.badgeAvatar.Text = "?";
+            // 
+            // pnlThan
+            // 
+            this.pnlThan.BackColor = System.Drawing.Color.FromArgb(243, 244, 248);
+            this.pnlThan.Controls.Add(this.cardSua);
+            this.pnlThan.Controls.Add(this.cardXem);
+            this.pnlThan.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlThan.Location = new System.Drawing.Point(0, 72);
+            this.pnlThan.Name = "pnlThan";
+            this.pnlThan.Size = new System.Drawing.Size(760, 408);
+            this.pnlThan.TabIndex = 0;
+            // 
+            // cardSua
+            // 
+            this.cardSua.BackColor = System.Drawing.Color.FromArgb(243, 244, 248);
+            this.cardSua.Controls.Add(this.lblGhiChuSua);
+            this.cardSua.Controls.Add(this.txtDiaChi);
+            this.cardSua.Controls.Add(this.lblNhanDiaChi);
+            this.cardSua.Controls.Add(this.txtTinhThanh);
+            this.cardSua.Controls.Add(this.lblNhanTinhThanh);
+            this.cardSua.Controls.Add(this.txtEmail);
+            this.cardSua.Controls.Add(this.lblNhanEmail);
+            this.cardSua.Controls.Add(this.txtSdt);
+            this.cardSua.Controls.Add(this.lblNhanSdt);
+            this.cardSua.Controls.Add(this.lblTieuDeSua);
+            this.cardSua.CornerRadius = 12;
+            this.cardSua.Location = new System.Drawing.Point(24, 12);
+            this.cardSua.Name = "cardSua";
+            this.cardSua.Padding = new System.Windows.Forms.Padding(1);
+            this.cardSua.RoundBorderColor = System.Drawing.Color.FromArgb(229, 231, 235);
+            this.cardSua.RoundFillColor = System.Drawing.Color.White;
+            this.cardSua.Size = new System.Drawing.Size(428, 384);
+            this.cardSua.TabIndex = 0;
+            // 
+            // lblGhiChuSua
+            // 
+            this.lblGhiChuSua.BackColor = System.Drawing.Color.White;
+            this.lblGhiChuSua.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblGhiChuSua.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this.lblGhiChuSua.Location = new System.Drawing.Point(18, 340);
+            this.lblGhiChuSua.Name = "lblGhiChuSua";
+            this.lblGhiChuSua.Size = new System.Drawing.Size(392, 36);
+            this.lblGhiChuSua.TabIndex = 9;
+            this.lblGhiChuSua.Text = "Mọi thay đổi đều được ghi vào nhật ký hệ thống.";
+            // 
+            // txtDiaChi
+            // 
+            this.txtDiaChi.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.txtDiaChi.Location = new System.Drawing.Point(18, 260);
+            this.txtDiaChi.MaxLength = 255;
+            this.txtDiaChi.Multiline = true;
+            this.txtDiaChi.Name = "txtDiaChi";
+            this.txtDiaChi.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
+            this.txtDiaChi.Size = new System.Drawing.Size(392, 64);
+            this.txtDiaChi.TabIndex = 3;
+            // 
+            // lblNhanDiaChi
+            // 
+            this.lblNhanDiaChi.BackColor = System.Drawing.Color.White;
+            this.lblNhanDiaChi.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.lblNhanDiaChi.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this.lblNhanDiaChi.Location = new System.Drawing.Point(18, 238);
+            this.lblNhanDiaChi.Name = "lblNhanDiaChi";
+            this.lblNhanDiaChi.Size = new System.Drawing.Size(392, 18);
+            this.lblNhanDiaChi.TabIndex = 7;
+            this.lblNhanDiaChi.Text = "Địa chỉ";
+            // 
+            // txtTinhThanh
+            // 
+            this.txtTinhThanh.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.txtTinhThanh.Location = new System.Drawing.Point(18, 198);
+            this.txtTinhThanh.MaxLength = 100;
+            this.txtTinhThanh.Name = "txtTinhThanh";
+            this.txtTinhThanh.Size = new System.Drawing.Size(392, 29);
+            this.txtTinhThanh.TabIndex = 2;
+            // 
+            // lblNhanTinhThanh
+            // 
+            this.lblNhanTinhThanh.BackColor = System.Drawing.Color.White;
+            this.lblNhanTinhThanh.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.lblNhanTinhThanh.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this.lblNhanTinhThanh.Location = new System.Drawing.Point(18, 176);
+            this.lblNhanTinhThanh.Name = "lblNhanTinhThanh";
+            this.lblNhanTinhThanh.Size = new System.Drawing.Size(392, 18);
+            this.lblNhanTinhThanh.TabIndex = 5;
+            this.lblNhanTinhThanh.Text = "Tỉnh / Thành phố";
+            // 
+            // txtEmail
+            // 
+            this.txtEmail.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.txtEmail.Location = new System.Drawing.Point(18, 136);
+            this.txtEmail.MaxLength = 100;
+            this.txtEmail.Name = "txtEmail";
+            this.txtEmail.Size = new System.Drawing.Size(392, 29);
+            this.txtEmail.TabIndex = 1;
+            // 
+            // lblNhanEmail
+            // 
+            this.lblNhanEmail.BackColor = System.Drawing.Color.White;
+            this.lblNhanEmail.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.lblNhanEmail.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this.lblNhanEmail.Location = new System.Drawing.Point(18, 114);
+            this.lblNhanEmail.Name = "lblNhanEmail";
+            this.lblNhanEmail.Size = new System.Drawing.Size(392, 18);
+            this.lblNhanEmail.TabIndex = 3;
+            this.lblNhanEmail.Text = "Email đơn vị";
+            // 
+            // txtSdt
+            // 
+            this.txtSdt.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.txtSdt.Location = new System.Drawing.Point(18, 74);
+            this.txtSdt.MaxLength = 20;
+            this.txtSdt.Name = "txtSdt";
+            this.txtSdt.Size = new System.Drawing.Size(392, 29);
+            this.txtSdt.TabIndex = 0;
+            // 
+            // lblNhanSdt
+            // 
+            this.lblNhanSdt.BackColor = System.Drawing.Color.White;
+            this.lblNhanSdt.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.lblNhanSdt.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this.lblNhanSdt.Location = new System.Drawing.Point(18, 52);
+            this.lblNhanSdt.Name = "lblNhanSdt";
+            this.lblNhanSdt.Size = new System.Drawing.Size(392, 18);
+            this.lblNhanSdt.TabIndex = 1;
+            this.lblNhanSdt.Text = "Số điện thoại";
+            // 
+            // lblTieuDeSua
+            // 
+            this.lblTieuDeSua.BackColor = System.Drawing.Color.White;
+            this.lblTieuDeSua.Dock = System.Windows.Forms.DockStyle.Top;
+            this.lblTieuDeSua.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
+            this.lblTieuDeSua.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
+            this.lblTieuDeSua.Location = new System.Drawing.Point(1, 1);
+            this.lblTieuDeSua.Name = "lblTieuDeSua";
+            this.lblTieuDeSua.Padding = new System.Windows.Forms.Padding(18, 14, 0, 0);
+            this.lblTieuDeSua.Size = new System.Drawing.Size(426, 44);
+            this.lblTieuDeSua.TabIndex = 0;
+            this.lblTieuDeSua.Text = "Thông tin liên hệ có thể thay đổi";
+            // 
+            // cardXem
+            // 
+            this.cardXem.BackColor = System.Drawing.Color.FromArgb(243, 244, 248);
+            this.cardXem.Controls.Add(this.lblGhiChuXem);
+            this.cardXem.Controls.Add(this.lblTenDangNhap);
+            this.cardXem.Controls.Add(this.lblNhanTenDangNhap);
+            this.cardXem.Controls.Add(this.lblNhanVienPhuTrach);
+            this.cardXem.Controls.Add(this.lblNhanNhanVienPhuTrach);
+            this.cardXem.Controls.Add(this.lblTrangThai);
+            this.cardXem.Controls.Add(this.lblNhanTrangThai);
+            this.cardXem.Controls.Add(this.lblLoaiDonVi);
+            this.cardXem.Controls.Add(this.lblNhanLoaiDonVi);
+            this.cardXem.Controls.Add(this.lblTenDonVi);
+            this.cardXem.Controls.Add(this.lblNhanTenDonVi);
+            this.cardXem.Controls.Add(this.lblMaKh);
+            this.cardXem.Controls.Add(this.lblNhanMaKh);
+            this.cardXem.Controls.Add(this.lblTieuDeXem);
+            this.cardXem.CornerRadius = 12;
+            this.cardXem.Location = new System.Drawing.Point(468, 12);
+            this.cardXem.Name = "cardXem";
+            this.cardXem.Padding = new System.Windows.Forms.Padding(1);
+            this.cardXem.RoundBorderColor = System.Drawing.Color.FromArgb(229, 231, 235);
+            this.cardXem.RoundFillColor = System.Drawing.Color.White;
+            this.cardXem.Size = new System.Drawing.Size(268, 384);
+            this.cardXem.TabIndex = 1;
+            // 
+            // lblGhiChuXem
+            // 
+            this.lblGhiChuXem.BackColor = System.Drawing.Color.White;
+            this.lblGhiChuXem.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblGhiChuXem.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this.lblGhiChuXem.Location = new System.Drawing.Point(18, 308);
+            this.lblGhiChuXem.Name = "lblGhiChuXem";
+            this.lblGhiChuXem.Size = new System.Drawing.Size(232, 68);
+            this.lblGhiChuXem.TabIndex = 13;
+            this.lblGhiChuXem.Text = "Cần đổi tên đơn vị hoặc loại đơn vị? Hãy liên hệ nhân viên phụ trách. Cấp học và mã số thuế chỉnh ở trang Thông tin đơn vị giáo dục.";
+            // 
+            // lblTenDangNhap
+            // 
+            this.lblTenDangNhap.AutoEllipsis = true;
+            this.lblTenDangNhap.BackColor = System.Drawing.Color.White;
+            this.lblTenDangNhap.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
+            this.lblTenDangNhap.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
+            this.lblTenDangNhap.Location = new System.Drawing.Point(18, 268);
+            this.lblTenDangNhap.Name = "lblTenDangNhap";
+            this.lblTenDangNhap.Size = new System.Drawing.Size(232, 22);
+            this.lblTenDangNhap.TabIndex = 12;
+            this.lblTenDangNhap.Text = "—";
+            // 
+            // lblNhanTenDangNhap
+            // 
+            this.lblNhanTenDangNhap.BackColor = System.Drawing.Color.White;
+            this.lblNhanTenDangNhap.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblNhanTenDangNhap.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this.lblNhanTenDangNhap.Location = new System.Drawing.Point(18, 252);
+            this.lblNhanTenDangNhap.Name = "lblNhanTenDangNhap";
+            this.lblNhanTenDangNhap.Size = new System.Drawing.Size(232, 16);
+            this.lblNhanTenDangNhap.TabIndex = 11;
+            this.lblNhanTenDangNhap.Text = "Tên đăng nhập";
+            // 
+            // lblNhanVienPhuTrach
+            // 
+            this.lblNhanVienPhuTrach.AutoEllipsis = true;
+            this.lblNhanVienPhuTrach.BackColor = System.Drawing.Color.White;
+            this.lblNhanVienPhuTrach.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
+            this.lblNhanVienPhuTrach.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
+            this.lblNhanVienPhuTrach.Location = new System.Drawing.Point(18, 228);
+            this.lblNhanVienPhuTrach.Name = "lblNhanVienPhuTrach";
+            this.lblNhanVienPhuTrach.Size = new System.Drawing.Size(232, 22);
+            this.lblNhanVienPhuTrach.TabIndex = 10;
+            this.lblNhanVienPhuTrach.Text = "—";
+            // 
+            // lblNhanNhanVienPhuTrach
+            // 
+            this.lblNhanNhanVienPhuTrach.BackColor = System.Drawing.Color.White;
+            this.lblNhanNhanVienPhuTrach.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblNhanNhanVienPhuTrach.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this.lblNhanNhanVienPhuTrach.Location = new System.Drawing.Point(18, 212);
+            this.lblNhanNhanVienPhuTrach.Name = "lblNhanNhanVienPhuTrach";
+            this.lblNhanNhanVienPhuTrach.Size = new System.Drawing.Size(232, 16);
+            this.lblNhanNhanVienPhuTrach.TabIndex = 9;
+            this.lblNhanNhanVienPhuTrach.Text = "Nhân viên phụ trách";
+            // 
+            // lblTrangThai
+            // 
+            this.lblTrangThai.AutoEllipsis = true;
+            this.lblTrangThai.BackColor = System.Drawing.Color.White;
+            this.lblTrangThai.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
+            this.lblTrangThai.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
+            this.lblTrangThai.Location = new System.Drawing.Point(18, 188);
+            this.lblTrangThai.Name = "lblTrangThai";
+            this.lblTrangThai.Size = new System.Drawing.Size(232, 22);
+            this.lblTrangThai.TabIndex = 8;
+            this.lblTrangThai.Text = "—";
+            // 
+            // lblNhanTrangThai
+            // 
+            this.lblNhanTrangThai.BackColor = System.Drawing.Color.White;
+            this.lblNhanTrangThai.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblNhanTrangThai.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this.lblNhanTrangThai.Location = new System.Drawing.Point(18, 172);
+            this.lblNhanTrangThai.Name = "lblNhanTrangThai";
+            this.lblNhanTrangThai.Size = new System.Drawing.Size(232, 16);
+            this.lblNhanTrangThai.TabIndex = 7;
+            this.lblNhanTrangThai.Text = "Trạng thái giao dịch";
+            // 
+            // lblLoaiDonVi
+            // 
+            this.lblLoaiDonVi.AutoEllipsis = true;
+            this.lblLoaiDonVi.BackColor = System.Drawing.Color.White;
+            this.lblLoaiDonVi.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
+            this.lblLoaiDonVi.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
+            this.lblLoaiDonVi.Location = new System.Drawing.Point(18, 148);
+            this.lblLoaiDonVi.Name = "lblLoaiDonVi";
+            this.lblLoaiDonVi.Size = new System.Drawing.Size(232, 22);
+            this.lblLoaiDonVi.TabIndex = 6;
+            this.lblLoaiDonVi.Text = "—";
+            // 
+            // lblNhanLoaiDonVi
+            // 
+            this.lblNhanLoaiDonVi.BackColor = System.Drawing.Color.White;
+            this.lblNhanLoaiDonVi.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblNhanLoaiDonVi.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this.lblNhanLoaiDonVi.Location = new System.Drawing.Point(18, 132);
+            this.lblNhanLoaiDonVi.Name = "lblNhanLoaiDonVi";
+            this.lblNhanLoaiDonVi.Size = new System.Drawing.Size(232, 16);
+            this.lblNhanLoaiDonVi.TabIndex = 5;
+            this.lblNhanLoaiDonVi.Text = "Loại đơn vị";
+            // 
+            // lblTenDonVi
+            // 
+            this.lblTenDonVi.AutoEllipsis = true;
+            this.lblTenDonVi.BackColor = System.Drawing.Color.White;
+            this.lblTenDonVi.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
+            this.lblTenDonVi.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
+            this.lblTenDonVi.Location = new System.Drawing.Point(18, 108);
+            this.lblTenDonVi.Name = "lblTenDonVi";
+            this.lblTenDonVi.Size = new System.Drawing.Size(232, 22);
+            this.lblTenDonVi.TabIndex = 4;
+            this.lblTenDonVi.Text = "—";
+            // 
+            // lblNhanTenDonVi
+            // 
+            this.lblNhanTenDonVi.BackColor = System.Drawing.Color.White;
+            this.lblNhanTenDonVi.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblNhanTenDonVi.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this.lblNhanTenDonVi.Location = new System.Drawing.Point(18, 92);
+            this.lblNhanTenDonVi.Name = "lblNhanTenDonVi";
+            this.lblNhanTenDonVi.Size = new System.Drawing.Size(232, 16);
+            this.lblNhanTenDonVi.TabIndex = 3;
+            this.lblNhanTenDonVi.Text = "Tên đơn vị";
+            // 
+            // lblMaKh
+            // 
+            this.lblMaKh.AutoEllipsis = true;
+            this.lblMaKh.BackColor = System.Drawing.Color.White;
+            this.lblMaKh.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
+            this.lblMaKh.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
+            this.lblMaKh.Location = new System.Drawing.Point(18, 68);
+            this.lblMaKh.Name = "lblMaKh";
+            this.lblMaKh.Size = new System.Drawing.Size(232, 22);
+            this.lblMaKh.TabIndex = 2;
+            this.lblMaKh.Text = "—";
+            // 
+            // lblNhanMaKh
+            // 
+            this.lblNhanMaKh.BackColor = System.Drawing.Color.White;
+            this.lblNhanMaKh.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblNhanMaKh.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this.lblNhanMaKh.Location = new System.Drawing.Point(18, 52);
+            this.lblNhanMaKh.Name = "lblNhanMaKh";
+            this.lblNhanMaKh.Size = new System.Drawing.Size(232, 16);
+            this.lblNhanMaKh.TabIndex = 1;
+            this.lblNhanMaKh.Text = "Mã khách hàng";
+            // 
+            // lblTieuDeXem
+            // 
+            this.lblTieuDeXem.BackColor = System.Drawing.Color.White;
+            this.lblTieuDeXem.Dock = System.Windows.Forms.DockStyle.Top;
+            this.lblTieuDeXem.Font = new System.Drawing.Font("Segoe UI Semibold", 11F);
+            this.lblTieuDeXem.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
+            this.lblTieuDeXem.Location = new System.Drawing.Point(1, 1);
+            this.lblTieuDeXem.Name = "lblTieuDeXem";
+            this.lblTieuDeXem.Padding = new System.Windows.Forms.Padding(18, 14, 0, 0);
+            this.lblTieuDeXem.Size = new System.Drawing.Size(266, 44);
+            this.lblTieuDeXem.TabIndex = 0;
+            this.lblTieuDeXem.Text = "Do công ty quản lý";
+            // 
+            // pnlChan
+            // 
+            this.pnlChan.BackColor = System.Drawing.Color.FromArgb(243, 244, 246);
+            this.pnlChan.Controls.Add(this.btnHuy);
+            this.pnlChan.Controls.Add(this.btnLuu);
+            this.pnlChan.Controls.Add(this.lblLoi);
+            this.pnlChan.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.pnlChan.Location = new System.Drawing.Point(0, 480);
+            this.pnlChan.Name = "pnlChan";
+            this.pnlChan.Size = new System.Drawing.Size(760, 60);
+            this.pnlChan.TabIndex = 1;
+            // 
+            // btnHuy
+            // 
+            this.btnHuy.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnHuy.BackColor = System.Drawing.Color.White;
+            this.btnHuy.DialogResult = System.Windows.Forms.DialogResult.Cancel;
+            this.btnHuy.FlatAppearance.BorderSize = 0;
+            this.btnHuy.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(229, 231, 235);
+            this.btnHuy.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnHuy.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.btnHuy.Location = new System.Drawing.Point(636, 11);
+            this.btnHuy.Name = "btnHuy";
+            this.btnHuy.Size = new System.Drawing.Size(100, 38);
+            this.btnHuy.TabIndex = 2;
+            this.btnHuy.Text = "Hủy bỏ";
+            this.btnHuy.UseVisualStyleBackColor = false;
+            // 
+            // btnLuu
+            // 
+            this.btnLuu.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnLuu.BackColor = System.Drawing.Color.FromArgb(79, 70, 229);
+            this.btnLuu.FlatAppearance.BorderSize = 0;
+            this.btnLuu.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(55, 48, 163);
+            this.btnLuu.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(67, 56, 202);
+            this.btnLuu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnLuu.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
+            this.btnLuu.ForeColor = System.Drawing.Color.White;
+            this.btnLuu.Location = new System.Drawing.Point(474, 11);
+            this.btnLuu.Name = "btnLuu";
+            this.btnLuu.Size = new System.Drawing.Size(150, 38);
+            this.btnLuu.TabIndex = 1;
+            this.btnLuu.Text = "Lưu thông tin";
+            this.btnLuu.UseVisualStyleBackColor = false;
+            this.btnLuu.Click += new System.EventHandler(this.btnLuu_Click);
+            // 
+            // lblLoi
+            // 
+            this.lblLoi.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+            this.lblLoi.ForeColor = System.Drawing.Color.FromArgb(190, 18, 60);
+            this.lblLoi.Location = new System.Drawing.Point(24, 10);
+            this.lblLoi.Name = "lblLoi";
+            this.lblLoi.Size = new System.Drawing.Size(440, 40);
+            this.lblLoi.TabIndex = 0;
+            this.lblLoi.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // FrmThaydoithongtinKH
+            // 
+            this.AcceptButton = this.btnLuu;
+            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            this.BackColor = System.Drawing.Color.FromArgb(243, 244, 248);
+            this.CancelButton = this.btnHuy;
+            this.ClientSize = new System.Drawing.Size(760, 540);
+            this.Controls.Add(this.pnlThan);
+            this.Controls.Add(this.pnlChan);
+            this.Controls.Add(this.pnlTieuDe);
+            this.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
+            this.MaximizeBox = false;
+            this.MinimizeBox = false;
+            this.Name = "FrmThaydoithongtinKH";
+            this.ShowInTaskbar = false;
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            this.Text = "Thay đổi thông tin khách hàng - VNAI";
+            this.Load += new System.EventHandler(this.FrmThaydoithongtinKH_Load);
+            this.pnlTieuDe.ResumeLayout(false);
+            this.pnlThan.ResumeLayout(false);
+            this.cardSua.ResumeLayout(false);
+            this.cardSua.PerformLayout();
+            this.cardXem.ResumeLayout(false);
+            this.pnlChan.ResumeLayout(false);
+            this.ResumeLayout(false);
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Panel pnlTieuDe;
+        private VnaiBadge badgeAvatar;
+        private System.Windows.Forms.Label lblTenDonViDau;
+        private System.Windows.Forms.Label lblMaDau;
+
+        private System.Windows.Forms.Panel pnlThan;
+        private VnaiPanel cardSua;
+        private System.Windows.Forms.Label lblTieuDeSua;
+        private System.Windows.Forms.Label lblNhanSdt;
+        private System.Windows.Forms.TextBox txtSdt;
+        private System.Windows.Forms.Label lblNhanEmail;
+        private System.Windows.Forms.TextBox txtEmail;
+        private System.Windows.Forms.Label lblNhanTinhThanh;
+        private System.Windows.Forms.TextBox txtTinhThanh;
+        private System.Windows.Forms.Label lblNhanDiaChi;
+        private System.Windows.Forms.TextBox txtDiaChi;
+        private System.Windows.Forms.Label lblGhiChuSua;
+
+        private VnaiPanel cardXem;
+        private System.Windows.Forms.Label lblTieuDeXem;
+        private System.Windows.Forms.Label lblNhanMaKh;
+        private System.Windows.Forms.Label lblMaKh;
+        private System.Windows.Forms.Label lblNhanTenDonVi;
+        private System.Windows.Forms.Label lblTenDonVi;
+        private System.Windows.Forms.Label lblNhanLoaiDonVi;
+        private System.Windows.Forms.Label lblLoaiDonVi;
+        private System.Windows.Forms.Label lblNhanTrangThai;
+        private System.Windows.Forms.Label lblTrangThai;
+        private System.Windows.Forms.Label lblNhanNhanVienPhuTrach;
+        private System.Windows.Forms.Label lblNhanVienPhuTrach;
+        private System.Windows.Forms.Label lblNhanTenDangNhap;
+        private System.Windows.Forms.Label lblTenDangNhap;
+        private System.Windows.Forms.Label lblGhiChuXem;
+
+        private System.Windows.Forms.Panel pnlChan;
+        private System.Windows.Forms.Label lblLoi;
+        private System.Windows.Forms.Button btnLuu;
+        private System.Windows.Forms.Button btnHuy;
+    }
+}

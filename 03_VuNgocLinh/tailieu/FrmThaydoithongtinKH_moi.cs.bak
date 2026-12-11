@@ -1,0 +1,224 @@
+using System;
+using System.Drawing;
+using System.Windows.Forms;
+using _02_VuNgocLinh.BUS;
+using _02_VuNgocLinh.DTO;
+
+namespace _02_VuNgocLinh.GUI.Popups
+{
+    /// <summary>
+    /// 1.1.3 FrmThaydoithongtinKH: khách hàng (tài khoản vai trò KHACHHANG) tự cập nhật thông tin liên hệ của đơn vị mình.
+    /// Nhân viên công ty dùng FrmThaydoithongtin, không dùng form này.
+    ///
+    /// Tự sửa được : số điện thoại, email, tỉnh / thành phố, địa chỉ của đơn vị.
+    /// Chỉ xem     : mã khách hàng, tên đơn vị, loại đơn vị, trạng thái giao dịch, nhân viên phụ trách, tên đăng nhập.
+    ///               Cấp học và mã số thuế chỉnh ở trang frmThongTinDonViGiaoDuc; form này giữ nguyên hai giá trị đó.
+    ///
+    /// Mã đơn vị truyền vào (thường là Session.MaKhachHang) phải trùng đơn vị gắn với tài khoản đang đăng nhập;
+    /// việc ghi dữ liệu và ghi NHATKY do ThongTinDonViGiaoDucBUS thực hiện, form không truyền mã đơn vị vào hàm ghi.
+    /// Lưu thành công thì DialogResult = OK.
+    /// </summary>
+    public partial class FrmThaydoithongtinKH : Form
+    {
+        private static readonly Color Slate = Color.FromArgb(100, 116, 139);
+        private static readonly Color RoseDam = Color.FromArgb(190, 18, 60);
+
+        private readonly ThongTinDonViGiaoDucBUS bus = new ThongTinDonViGiaoDucBUS();
+        private readonly string maKhYeuCau;
+        private ThongTinDonViGiaoDucDTO duLieu;
+
+        /// <summary>Bắt buộc có hàm tạo không tham số để Designer mở được form.</summary>
+        public FrmThaydoithongtinKH()
+        {
+            InitializeComponent();
+        }
+
+        /// <param name="maKh">KHACHHANG.MAKH (dạng chuỗi); bỏ trống thì lấy từ phiên đăng nhập.</param>
+        public FrmThaydoithongtinKH(string maKh) : this()
+        {
+            maKhYeuCau = maKh;
+        }
+
+        private void FrmThaydoithongtinKH_Load(object sender, EventArgs e)
+        {
+            if (DesignMode) return;
+
+            string ma = string.IsNullOrWhiteSpace(maKhYeuCau) ? Session.MaKhachHang : maKhYeuCau;
+            int maKh;
+            if (!int.TryParse(ma, out maKh))
+            {
+                TuChoi("Không xác định được đơn vị khách hàng của tài khoản này.");
+                return;
+            }
+
+            TaiDuLieu(maKh);
+        }
+
+        private void TuChoi(string lyDo)
+        {
+            MessageBox.Show(lyDo, "Không thể mở", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            DialogResult = DialogResult.Cancel;
+            Close();
+        }
+
+        private void TaiDuLieu(int maKh)
+        {
+            try
+            {
+                // Chỉ cho sửa đơn vị gắn với tài khoản đang đăng nhập
+                int? maCuaTaiKhoan = bus.TimMaKhachHang();
+                if (!maCuaTaiKhoan.HasValue)
+                {
+                    TuChoi("Tài khoản này chưa gắn với đơn vị khách hàng nào.");
+                    return;
+                }
+                if (maCuaTaiKhoan.Value != maKh)
+                {
+                    TuChoi("Bạn chỉ được thay đổi thông tin của đơn vị gắn với tài khoản đang đăng nhập.");
+                    return;
+                }
+
+                duLieu = bus.LayDuLieu(maKh);
+                if (duLieu == null)
+                {
+                    TuChoi("Không tìm thấy thông tin đơn vị khách hàng.");
+                    return;
+                }
+
+                string maHienThi = string.IsNullOrWhiteSpace(duLieu.MaKHNoiBo) ? "KH" + duLieu.MaKH : duLieu.MaKHNoiBo;
+                string loai = TenLoaiDonVi(duLieu.LoaiDonVi);
+
+                // Phần đầu
+                badgeAvatar.Text = VietTat(duLieu.TenDonVi);
+                lblTenDonViDau.Text = duLieu.TenDonVi;
+                lblMaDau.Text = maHienThi + "  ·  " + loai;
+
+                // Phần chỉ xem
+                lblMaKh.Text = maHienThi;
+                lblTenDonVi.Text = HoacGach(duLieu.TenDonVi);
+                lblLoaiDonVi.Text = loai;
+                lblTrangThai.Text = TenTrangThai(duLieu.TrangThai);
+                lblNhanVienPhuTrach.Text = HoacGach(duLieu.TenNhanVienPhuTrach);
+                lblTenDangNhap.Text = HoacGach(Session.UserName);
+
+                // Phần được sửa
+                txtSdt.Text = duLieu.Sdt;
+                txtEmail.Text = duLieu.Email;
+                txtTinhThanh.Text = duLieu.TinhThanh;
+                txtDiaChi.Text = duLieu.DiaChi;
+                txtSdt.Focus();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Không tải được thông tin khách hàng: " + ex.Message, "Lỗi",
+                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+                DialogResult = DialogResult.Cancel;
+                Close();
+            }
+        }
+
+        private void btnLuu_Click(object sender, EventArgs e)
+        {
+            if (duLieu == null) return;
+            HienThongBao(null, true);
+
+            // Cấp học và mã số thuế giữ nguyên giá trị đang có; chỉ bốn trường liên hệ được đổi ở form này
+            CapNhatDonViInput d = new CapNhatDonViInput
+            {
+                CapHoc = duLieu.CapHoc,
+                MaSoThue = duLieu.MaSoThue,
+                DiaChi = txtDiaChi.Text,
+                TinhThanh = txtTinhThanh.Text,
+                Sdt = txtSdt.Text,
+                Email = txtEmail.Text
+            };
+
+            if (KhongThayDoi(d))
+            {
+                HienThongBao("Chưa có thay đổi nào để lưu.", false);
+                return;
+            }
+
+            string loi;
+            btnLuu.Enabled = false;
+            Cursor cu = Cursor.Current;
+            Cursor.Current = Cursors.WaitCursor;
+            try
+            {
+                loi = bus.CapNhatDonVi(d);
+            }
+            finally
+            {
+                Cursor.Current = cu;
+                btnLuu.Enabled = true;
+            }
+
+            if (loi == null)
+            {
+                MessageBox.Show("Đã cập nhật thông tin khách hàng.", "Thành công",
+                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                DialogResult = DialogResult.OK;
+                Close();
+                return;
+            }
+
+            HienThongBao(loi, true);
+        }
+
+        // ════════════════════════════════════════════════════════════
+        //  TIỆN ÍCH
+        // ════════════════════════════════════════════════════════════
+        private bool KhongThayDoi(CapNhatDonViInput d)
+        {
+            return Giong(d.DiaChi, duLieu.DiaChi)
+                && Giong(d.TinhThanh, duLieu.TinhThanh)
+                && Giong(d.Sdt, duLieu.Sdt)
+                && Giong(d.Email, duLieu.Email);
+        }
+
+        private static bool Giong(string a, string b)
+        {
+            return string.Equals((a ?? string.Empty).Trim(), (b ?? string.Empty).Trim(), StringComparison.Ordinal);
+        }
+
+        private void HienThongBao(string noiDung, bool laLoi)
+        {
+            lblLoi.ForeColor = laLoi ? RoseDam : Slate;
+            lblLoi.Text = noiDung ?? string.Empty;
+        }
+
+        private static string HoacGach(string s)
+        {
+            return string.IsNullOrWhiteSpace(s) ? "—" : s.Trim();
+        }
+
+        private static string TenLoaiDonVi(string ma)
+        {
+            switch ((ma ?? string.Empty).Trim().ToUpperInvariant())
+            {
+                case "CONG_LAP": return "Công lập";
+                case "TU_THUC": return "Tư thục";
+                default: return HoacGach(ma);
+            }
+        }
+
+        private static string TenTrangThai(string ma)
+        {
+            switch ((ma ?? string.Empty).Trim().ToUpperInvariant())
+            {
+                case "HOAT_DONG": return "Hoạt động";
+                case "NGUNG_GIAO_DICH": return "Ngừng giao dịch";
+                default: return HoacGach(ma);
+            }
+        }
+
+        /// <summary>Chữ viết tắt cho ảnh đại diện: chữ cái đầu của hai từ cuối trong tên đơn vị.</summary>
+        private static string VietTat(string ten)
+        {
+            string[] tu = (ten ?? string.Empty).Split(new[] { ' ' }, StringSplitOptions.RemoveEmptyEntries);
+            if (tu.Length == 0) return "?";
+            if (tu.Length == 1) return tu[0].Substring(0, 1).ToUpper();
+            return (tu[tu.Length - 2].Substring(0, 1) + tu[tu.Length - 1].Substring(0, 1)).ToUpper();
+        }
+    }
+}
